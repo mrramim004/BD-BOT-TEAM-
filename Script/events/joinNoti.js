@@ -104,14 +104,14 @@ module.exports.run = async function ({ api, event, Users }) {
       const prefix = global.config.PREFIX || "/";
       return api.sendMessage(
 `┌───🌸────🌷───┐
-│👑 𝐑𝐈𝐘𝐀 𝐁𝐎𝐓 𝐇𝐄𝐑𝐄 ✨
+│👑 Sakhina 𝐁𝐎𝐓 𝐇𝐄𝐑𝐄 ✨
 └───🎀────🪄───┘
 
 🎀 তোমাদের মধ্যে চলে এসেছি আমি
 🎀 বিনোদন দিবো, কথা বলবো, মজা করবো
 
 💠 𝐏𝐫𝐞𝐟𝐢𝐱 : ${prefix}
-👑 𝐎𝐰𝐧𝐞𝐫 : 乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐
+👑 𝐎𝐰𝐧𝐞𝐫 : 😎⎯͢⎯⃝👑 Rɪᴅᴡᴀɴ Aʜᴍᴇᴅツ👑😎
 
 ━━━━━━━━━━━━━━━━━━
 
