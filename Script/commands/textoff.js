@@ -121,7 +121,23 @@ const ADMIN_ONLY = `⛔ শুধু গ্রুপ অ্যাডমিনর
 👑 ${CREDIT}`;
 
 // ================== CORE ==================
+const BOT_NOT_ADMIN = () => `⛔ বট এখানে অ্যাডমিন না!
+━━━━━━━━━━━━━━━━━━
+🤖 টেক্সট অফ চালাতে বটকে আগে এই গ্রুপের অ্যাডমিন বানাও।
+🥾 অ্যাডমিন ছাড়া বট নিয়ম ভঙ্গকারীকে কিক করতে পারে না।
+✅ বটকে অ্যাডমিন বানিয়ে তারপর আবার কমান্ড দাও।
+👑 ${CREDIT}`;
+
+async function botIsAdmin(api, threadID) {
+  try {
+    const info = await api.getThreadInfo(threadID);
+    const botID = String(api.getCurrentUserID());
+    return (info.adminIDs || []).map(i => String(i.id)).includes(botID);
+  } catch (e) { return false; }
+}
+
 async function turnOff(api, threadID, senderID, args) {
+  if (!(await botIsAdmin(api, threadID))) return send(api, BOT_NOT_ADMIN(), threadID);
   const t = parseTime(args);
   if (t.invalid) {
     return send(api,
