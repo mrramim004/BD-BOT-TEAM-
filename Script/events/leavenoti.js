@@ -49,7 +49,7 @@ module.exports.run = async function ({ api, event, Users }) {
     // 🎯 Message with frame + kicker info
     const msg = `
 ╔═════════════════╗
-║ 🚫 GROUP REMOVE 🚫 ║
+║ 🚫 Mood Swing Adda 🚫 ║
 ╠═════════════════╣
 👤 Name: ${leftName}
 ⚡ Kicked By: ${kickerName}
